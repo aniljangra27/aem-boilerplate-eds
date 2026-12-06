@@ -1,3 +1,8 @@
+/* stylelint-disable no-descending-specificity -- consolidated variant file */
+
+/* Columns block — base + variants (columns-about, columns-promo, columns-pullquote) */
+
+/* ===== Base columns ===== */
 .columns > div {
   display: flex;
   flex-direction: column;
@@ -19,15 +24,218 @@
   display: block;
 }
 
-@media (width >= 900px) {
+@media (width >= 768px) {
   .columns > div {
     align-items: center;
     flex-direction: unset;
-    gap: 24px;
+    gap: var(--gap-lg);
   }
 
   .columns > div > div {
     flex: 1;
     order: unset;
+  }
+}
+
+/* ===== Columns About variant ===== */
+.columns.columns-about > div {
+  gap: var(--gap-xl);
+}
+
+/* source keeps text before the image on mobile */
+.columns.columns-about > div > div {
+  order: unset;
+}
+
+.columns.columns-about .columns-text-col h2 {
+  margin-bottom: var(--gap-xl);
+  letter-spacing: normal;
+}
+
+.columns.columns-about .columns-text-col p {
+  margin-bottom: var(--gap-md);
+  color: var(--text-color-muted);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Image column: rounded, fixed 360px crop matching the original */
+.columns.columns-about .columns-img-col img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: var(--card-border-radius);
+  display: block;
+}
+
+@media (width >= 768px) {
+  .columns.columns-about > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap-xl);
+    align-items: start;
+  }
+}
+
+/* ===== Columns Promo variant ===== */
+
+/* narrow container override via :has() */
+.columns-wrapper:has(.columns-promo) {
+  max-width: var(--container-narrow-max-width);
+}
+
+/* row = grid of promo cards */
+.columns.columns-promo > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-lg);
+}
+
+/* each cell = promo card */
+.columns.columns-promo > div > div {
+  padding: var(--gap-lg);
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color-light);
+  border-radius: var(--card-border-radius);
+  transition: var(--card-hover-transition);
+}
+
+.columns.columns-promo > div > div:hover {
+  background-color: var(--cream-color);
+  border-color: var(--border-color);
+  box-shadow: var(--card-hover-shadow);
+}
+
+/* eyebrow — em wrapper */
+.columns.columns-promo em {
+  display: inline-block;
+  font-style: normal;
+  font-family: var(--heading-font-family);
+  font-size: var(--body-font-size-s);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--accent-color);
+}
+
+.columns.columns-promo h3 {
+  margin-bottom: var(--gap-xs);
+}
+
+.columns.columns-promo p {
+  color: var(--text-color-muted);
+  font-size: var(--body-font-size-m);
+  line-height: 1.6;
+}
+
+/* ghost button link */
+.columns.columns-promo a:any-link {
+  display: inline-block;
+  font-family: var(--button-font-family);
+  font-size: var(--button-font-size);
+  font-weight: var(--button-font-weight);
+  letter-spacing: var(--button-letter-spacing);
+  text-decoration: none;
+  padding: var(--button-padding);
+  background-color: transparent;
+  color: var(--dark-color);
+  border: 2px solid var(--dark-color);
+  border-radius: var(--button-border-radius);
+  box-shadow: 3px 3px 0 var(--accent-color);
+  transition: var(--button-transition);
+}
+
+.columns.columns-promo a:any-link:hover {
+  background-color: var(--dark-color);
+  color: var(--background-color);
+  transform: translateY(-2px);
+  box-shadow: 5px 5px 0 var(--accent-color);
+}
+
+.columns.columns-promo a:any-link:active {
+  background-color: var(--dark-color);
+  color: var(--background-color);
+  transform: translateY(0);
+  box-shadow: 0 0 0 var(--accent-color);
+}
+
+.columns.columns-promo img {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .columns.columns-promo > div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Columns Pullquote variant ===== */
+.columns.columns-pullquote > div {
+  gap: var(--gap-lg);
+}
+
+/* gear list column */
+.columns.columns-pullquote .columns-text-col h3 {
+  margin-bottom: var(--gap-xs);
+  letter-spacing: normal;
+}
+
+.columns.columns-pullquote .columns-text-col ul {
+  list-style: disc;
+  margin: 0;
+  padding: 0 0 0 var(--gap-lg);
+}
+
+.columns.columns-pullquote .columns-text-col li {
+  margin-bottom: var(--gap-sm);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* pull quote column: amber rule spans quote + attribution */
+.columns.columns-pullquote .columns-quote-col {
+  border-left: 4px solid var(--accent-color);
+  padding-left: var(--gap-lg);
+}
+
+.columns.columns-pullquote .columns-quote-col blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+}
+
+/* attribution line (the paragraph after the blockquote);
+   10px top offset matches the source cite sitting in a 25.6px line box */
+.columns.columns-pullquote .columns-quote-col p {
+  margin: 0;
+  padding-top: 10px;
+  font-family: var(--heading-font-family);
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 1.2px;
+  line-height: 18px;
+  color: var(--accent-color);
+}
+
+.columns.columns-pullquote .columns-quote-col blockquote p {
+  margin: 0 0 var(--gap-md);
+  padding-top: 0;
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  letter-spacing: normal;
+  line-height: 1.4;
+  color: var(--text-color);
+}
+
+@media (width >= 768px) {
+  .columns.columns-pullquote > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap-lg);
+    align-items: center;
+  }
+
+  .columns.columns-pullquote .columns-quote-col {
+    grid-column: span 2;
   }
 }

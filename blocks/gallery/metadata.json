@@ -1,0 +1,22 @@
+{
+  "variantName": "gallery",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link",
+    "purpose": "Photo grid"
+  },
+  "contentPattern": {
+    "structure": "one row per image (or cells of images); each cell holds a picture"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_0b3e7b31e2b8"
+  ],
+  "usage": "Photo galleries.",
+  "reuseGuidance": "CSS-only block; images only, alt text required."
+}

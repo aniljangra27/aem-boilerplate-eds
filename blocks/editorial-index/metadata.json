@@ -1,0 +1,22 @@
+{
+  "variantName": "editorial-index",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text",
+    "purpose": "Numbered editorial principles list with large accent numbers"
+  },
+  "contentPattern": {
+    "structure": "one row per item; number cell (e.g. 01) + content cell (h3 + paragraph)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_660593c54a41"
+  ],
+  "usage": "Numbered principles or manifesto lists.",
+  "reuseGuidance": "CSS-only block; author the number as plain text in the first cell."
+}

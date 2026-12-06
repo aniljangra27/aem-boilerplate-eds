@@ -7,11 +7,34 @@ export default function decorate(block) {
     const li = document.createElement('li');
     while (row.firstElementChild) li.append(row.firstElementChild);
     [...li.children].forEach((div) => {
-      if (div.children.length === 1 && div.querySelector('picture')) div.className = 'cards-card-image';
-      else div.className = 'cards-card-body';
+      if (div.children.length === 1
+        && (div.querySelector('picture') || div.querySelector(':scope > p > img'))) {
+        div.className = 'cards-card-image';
+      } else {
+        div.className = 'cards-card-body';
+        const tag = div.querySelector(':scope > p:first-child');
+        if (tag && !tag.querySelector('a, img')) tag.classList.add('tag-pill');
+      }
     });
+    // Full-surface clickability: stretch the card's primary (title) link over the
+    // whole card with a CSS ::after overlay, keeping one accessible link per card.
+    // cards-feature keeps its CTA as a real link/button (light-section feature cards).
+    const link = block.classList.contains('cards-feature')
+      ? null
+      : li.querySelector('.cards-card-body :is(h1, h2, h3, h4, h5, h6) a')
+        || li.querySelector('.cards-card-body a');
+    if (link) {
+      link.classList.add('cards-card-link');
+      li.classList.add('cards-card-linked');
+    }
     ul.append(li);
   });
-  ul.querySelectorAll('picture > img').forEach((img) => img.closest('picture').replaceWith(createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }])));
-  block.replaceChildren(ul);
+  ul.querySelectorAll('picture > img').forEach((img) => {
+    const url = new URL(img.src, window.location.href);
+    if (url.origin !== window.location.origin || /\.svg$/i.test(url.pathname)) return;
+    const optimizedPic = createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }]);
+    img.closest('picture').replaceWith(optimizedPic);
+  });
+  block.textContent = '';
+  block.append(ul);
 }

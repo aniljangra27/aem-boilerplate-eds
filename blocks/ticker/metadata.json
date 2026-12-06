@@ -1,0 +1,22 @@
+{
+  "variantName": "ticker",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "",
+    "purpose": "Horizontally scrolling tag ticker"
+  },
+  "contentPattern": {
+    "structure": "one row, one cell with one paragraph per ticker item"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_a54c53ac9c0e"
+  ],
+  "usage": "Activity/category ticker band.",
+  "reuseGuidance": "Decorative (aria-hidden); keep items short."
+}

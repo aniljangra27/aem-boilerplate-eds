@@ -1,0 +1,33 @@
+{
+  "variantName": "cards",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + image + heading + text",
+    "purpose": "Grid of cards: image article cards (cards-article) or text-only feature cards (cards-feature)"
+  },
+  "contentPattern": {
+    "structure": "one row per card; image cell (picture or img in p) + body cell (optional tag-pill paragraph, h3 heading, text, link)"
+  },
+  "options": [
+    {
+      "class": "cards-article",
+      "label": "Cards Article"
+    },
+    {
+      "class": "cards-feature",
+      "label": "Cards Feature"
+    }
+  ],
+  "memberVariantIds": [
+    "v_b5bb7ef541ee",
+    "v_a8d095b38311",
+    "v_cf8973ed79d8"
+  ],
+  "usage": "Story/article listings (cards-article) and value/feature highlights (cards-feature, dark or light section).",
+  "reuseGuidance": "Use cards-article for image + title + Read More teasers; cards-feature for text-only cards. In dark sections cards-feature renders as glass cards; in light sections as solid cards with a CTA kept as a real link/button."
+}

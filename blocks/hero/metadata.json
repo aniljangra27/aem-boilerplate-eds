@@ -1,0 +1,29 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "image + text + heading + link",
+    "purpose": "Full-bleed image hero with overlay content; article option for blog posts"
+  },
+  "contentPattern": {
+    "structure": "row 1: background image; row 2: content cell (eyebrow/tag pill, heading, text, CTA buttons; article: breadcrumbs, tags, h1, author byline)"
+  },
+  "options": [
+    {
+      "class": "article",
+      "label": "Article"
+    }
+  ],
+  "memberVariantIds": [
+    "v_e3f92ab9d897",
+    "v_68366e1b5c1d",
+    "v_574ebfc715de"
+  ],
+  "usage": "Top of landing, hub and info pages (base) and blog article pages (article).",
+  "reuseGuidance": "Use the base hero for landing pages; add the article option for blog posts."
+}

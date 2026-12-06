@@ -1,0 +1,22 @@
+{
+  "variantName": "faq-list",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button",
+    "purpose": "Expandable FAQ list using native details/summary with animated open/close"
+  },
+  "contentPattern": {
+    "structure": "one row per question; question cell + answer cell"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_3c29d39da5f6"
+  ],
+  "usage": "FAQ sections.",
+  "reuseGuidance": "Keep questions short; the answer cell can hold rich text."
+}

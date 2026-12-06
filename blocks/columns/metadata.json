@@ -1,0 +1,36 @@
+{
+  "variantName": "columns",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + list + text",
+    "purpose": "Multi-column layout with variants for about (text + image) and pull-quote (list + dark quote panel)"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells; text cell (heading, paragraphs or list) + image cell or blockquote cell"
+  },
+  "options": [
+    {
+      "class": "columns-pullquote",
+      "label": "Columns Pullquote"
+    },
+    {
+      "class": "columns-about",
+      "label": "Columns About"
+    },
+    {
+      "class": "columns-promo",
+      "label": "Columns Promo"
+    }
+  ],
+  "memberVariantIds": [
+    "v_f21277a73825",
+    "v_cd921e4b3f64"
+  ],
+  "usage": "About/intro splits (columns-about) and gear list + pull-quote sidebars (columns-pullquote).",
+  "reuseGuidance": "Pick the option by content: columns-about for text + image, columns-pullquote for list + quote, columns-promo for narrow promo panels."
+}

@@ -1,0 +1,22 @@
+{
+  "variantName": "team-profile",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + text",
+    "purpose": "Team member profile with circular avatar, name/role and bio"
+  },
+  "contentPattern": {
+    "structure": "one row per profile; avatar cell (image + name) + text cell (role, bio paragraphs)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_07e30f811ec2"
+  ],
+  "usage": "Team pages, typically one profile per tab section.",
+  "reuseGuidance": "Place inside a tabs-styled section to build a tabbed team list."
+}

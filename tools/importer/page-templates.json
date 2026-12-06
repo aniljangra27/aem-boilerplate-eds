@@ -1,0 +1,476 @@
+{
+  "templates": [
+    {
+      "name": "content-page",
+      "urls": [
+        "https://wknd-adventures.com/about.html",
+        "https://wknd-adventures.com/adventures.html",
+        "https://wknd-adventures.com/basecamp.html",
+        "https://wknd-adventures.com/blog/alpine-cycling.html",
+        "https://wknd-adventures.com/blog/desert-survival-guide.html",
+        "https://wknd-adventures.com/blog/kayaking-norway.html",
+        "https://wknd-adventures.com/blog/mountain-photography.html",
+        "https://wknd-adventures.com/blog/patagonia-trek.html",
+        "https://wknd-adventures.com/blog/surfing-costa-rica.html",
+        "https://wknd-adventures.com/blog/ultralight-backpacking.html",
+        "https://wknd-adventures.com/blog/wild-swimming-guide.html",
+        "https://wknd-adventures.com/blog/winter-mountaineering.html",
+        "https://wknd-adventures.com/blog/yosemite-rock-climbing.html",
+        "https://wknd-adventures.com/community.html",
+        "https://wknd-adventures.com/destinations.html",
+        "https://wknd-adventures.com/expeditions.html",
+        "https://wknd-adventures.com/faq.html",
+        "https://wknd-adventures.com/field-notes.html",
+        "https://wknd-adventures.com/gear.html",
+        "https://wknd-adventures.com/index.html",
+        "https://wknd-adventures.com/sustainability.html"
+      ],
+      "description": "Page opening with a full-width photo hero (tag, large title, optional intro and button), followed by stacked full-width sections of text, card grids, columns, tabs or accordions, ending with a call-to-action band",
+      "blocks": [
+        {
+          "name": "hero",
+          "instances": [
+            "#main-content > section.hero-section"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/about.html": [
+              "#main-content > section.hero-section.hero-section--full"
+            ],
+            "https://wknd-adventures.com/adventures.html": [
+              "#main-content > section.hero-section.hero-section--full"
+            ],
+            "https://wknd-adventures.com/basecamp.html": [
+              "#main-content > section.hero-section.hero-section--full > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/alpine-cycling.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/desert-survival-guide.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/kayaking-norway.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/mountain-photography.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/patagonia-trek.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/surfing-costa-rica.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/ultralight-backpacking.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/wild-swimming-guide.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/winter-mountaineering.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/blog/yosemite-rock-climbing.html": [
+              "#main-content > section.hero-section > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/community.html": [
+              "#main-content > section.hero-section.hero-section--full"
+            ],
+            "https://wknd-adventures.com/destinations.html": [
+              "#main-content > section.hero-section.hero-section--full > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/expeditions.html": [
+              "#main-content > section.hero-section.hero-section--full > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/faq.html": [
+              "#main-content > section.hero-section.hero-section--full > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/field-notes.html": [
+              "#main-content > section.hero-section.hero-section--full"
+            ],
+            "https://wknd-adventures.com/gear.html": [
+              "#main-content > section.hero-section.hero-section--full"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > section.hero-section.hero-section--full > div.hero-bg"
+            ],
+            "https://wknd-adventures.com/sustainability.html": [
+              "#main-content > section.hero-section.hero-section--full"
+            ]
+          }
+        },
+        {
+          "name": "cards",
+          "instances": [
+            ".grid-layout:has(.article-card)",
+            ".grid-layout:has(.card-body):not(:has(.article-card))"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/about.html": [
+              "#main-content > section:nth-child(4) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+              "#main-content > section:nth-child(8) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/adventures.html": [
+              "#main-content > section:nth-child(4) > div > div.tab-container.tab-container--wide > div:nth-child(2)",
+              "#main-content > section:nth-child(6) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+              "#main-content > section:nth-child(7) > div:nth-child(2)"
+            ],
+            "https://wknd-adventures.com/basecamp.html": [
+              "#main-content > section:nth-child(3) > div > div.tab-container.tab-container--wide > div:nth-child(2)"
+            ],
+            "https://wknd-adventures.com/blog/alpine-cycling.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/desert-survival-guide.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/kayaking-norway.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/mountain-photography.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/patagonia-trek.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/surfing-costa-rica.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/ultralight-backpacking.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/wild-swimming-guide.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/winter-mountaineering.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/yosemite-rock-climbing.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/community.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/destinations.html": [
+              "#main-content > section:nth-child(4) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+              "#main-content > section:nth-child(9) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/expeditions.html": [
+              "#main-content > section:nth-child(3) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+              "#main-content > section:nth-child(6) > div > div.tab-container.tab-container--wide > div:nth-child(2)"
+            ],
+            "https://wknd-adventures.com/faq.html": [
+              "#main-content > section:nth-child(8) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/field-notes.html": [
+              "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/gear.html": [
+              "#main-content > section:nth-child(4) > div > div.tab-container.tab-container--wide > div:nth-child(2)",
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > section:nth-child(3) > div > div.tab-container.tab-container--wide > div:nth-child(2)"
+            ],
+            "https://wknd-adventures.com/sustainability.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+              "#main-content > section:nth-child(6) > div > div.grid-layout.desktop-3-column.grid-gap-lg"
+            ]
+          }
+        },
+        {
+          "name": "columns",
+          "instances": [
+            ".grid-layout:has(.pull-quote)",
+            ".tablet-1-column:not(:has(.card))"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/about.html": [
+              "#main-content > section:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/blog/alpine-cycling.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/desert-survival-guide.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/kayaking-norway.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/mountain-photography.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/patagonia-trek.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/surfing-costa-rica.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/ultralight-backpacking.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/wild-swimming-guide.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/winter-mountaineering.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/blog/yosemite-rock-climbing.html": [
+              "#main-content > section.section.secondary-section"
+            ]
+          }
+        },
+        {
+          "name": "featured-article",
+          "instances": [
+            ".featured-article"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/adventures.html": [
+              "#main-content > section:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/community.html": [
+              "#main-content > section:nth-child(3)",
+              "#main-content > section:nth-child(6)"
+            ],
+            "https://wknd-adventures.com/destinations.html": [
+              "#main-content > section:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/field-notes.html": [
+              "#main-content > section.section.secondary-section"
+            ],
+            "https://wknd-adventures.com/gear.html": [
+              "#main-content > section:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > section:nth-child(2)"
+            ],
+            "https://wknd-adventures.com/sustainability.html": [
+              "#main-content > section.section.secondary-section"
+            ]
+          }
+        },
+        {
+          "name": "editorial-index",
+          "instances": [
+            ".editorial-index"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/adventures.html": [
+              "#main-content > section:nth-child(7) > div:nth-child(1) > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(7) > div:nth-child(1) > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(7) > div:nth-child(1) > div.editorial-index > div:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/community.html": [
+              "#main-content > section:nth-child(4) > div > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(4) > div > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(4) > div > div.editorial-index > div:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/expeditions.html": [
+              "#main-content > section:nth-child(5) > div > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(5) > div > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(5) > div > div.editorial-index > div:nth-child(3)",
+              "#main-content > section:nth-child(7) > div > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(7) > div > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(7) > div > div.editorial-index > div:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/gear.html": [
+              "#main-content > section:nth-child(6) > div > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(6) > div > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(6) > div > div.editorial-index > div:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > section:nth-child(7) > div > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(7) > div > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(7) > div > div.editorial-index > div:nth-child(3)"
+            ],
+            "https://wknd-adventures.com/sustainability.html": [
+              "#main-content > section:nth-child(2) > div > div.editorial-index > div:nth-child(1)",
+              "#main-content > section:nth-child(2) > div > div.editorial-index > div:nth-child(2)",
+              "#main-content > section:nth-child(2) > div > div.editorial-index > div:nth-child(3)"
+            ]
+          }
+        },
+        {
+          "name": "faq-list",
+          "instances": [
+            ".faq-list"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/basecamp.html": [
+              "#main-content > section:nth-child(4) > div > div.faq-list"
+            ],
+            "https://wknd-adventures.com/community.html": [
+              "#main-content > section:nth-child(8) > div > div.faq-list"
+            ],
+            "https://wknd-adventures.com/faq.html": [
+              "#planning > div > div.faq-list",
+              "#stories > div > div.faq-list",
+              "#main-content > section:nth-child(5) > div > div.faq-list",
+              "#main-content > section:nth-child(6) > div > div.faq-list",
+              "#main-content > section:nth-child(7) > div > div.faq-list"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > section:nth-child(6) > div > div.faq-list"
+            ]
+          }
+        },
+        {
+          "name": "ticker",
+          "instances": [
+            ".ticker-strip"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/basecamp.html": [
+              "#main-content > div"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > div"
+            ]
+          }
+        },
+        {
+          "name": "gallery",
+          "instances": [
+            ".grid-layout:has(.gallery-img)"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/blog/alpine-cycling.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/desert-survival-guide.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/kayaking-norway.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/mountain-photography.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/patagonia-trek.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/surfing-costa-rica.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/ultralight-backpacking.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/wild-swimming-guide.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/winter-mountaineering.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/blog/yosemite-rock-climbing.html": [
+              "#main-content > section.section.inverse-section > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ],
+            "https://wknd-adventures.com/index.html": [
+              "#main-content > section:nth-child(8) > div > div.grid-layout.desktop-3-column.grid-images.grid-gap-lg"
+            ]
+          }
+        },
+        {
+          "name": "team-profile",
+          "instances": [
+            ".tab-pane:has(.profile-circle)"
+          ],
+          "pageInstances": {
+            "https://wknd-adventures.com/about.html": [
+              "#tab-jordan"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Hero",
+          "selector": [
+            "#main-content > section.hero-section"
+          ],
+          "style": null,
+          "blocks": [
+            "hero"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "dark",
+          "name": "Dark section",
+          "selector": [
+            "#main-content > section.inverse-section"
+          ],
+          "style": "dark",
+          "blocks": [
+            "cards",
+            "gallery",
+            "columns"
+          ],
+          "defaultContent": [
+            "h2",
+            "p"
+          ]
+        },
+        {
+          "id": "secondary",
+          "name": "Secondary (beige) section",
+          "selector": [
+            "#main-content > section.secondary-section"
+          ],
+          "style": "secondary",
+          "blocks": [
+            "featured-article",
+            "cards",
+            "editorial-index"
+          ],
+          "defaultContent": [
+            "h2",
+            "p"
+          ]
+        },
+        {
+          "id": "accent",
+          "name": "Accent (orange) CTA band",
+          "selector": [
+            "#main-content > section.accent-section"
+          ],
+          "style": "accent",
+          "blocks": [],
+          "defaultContent": [
+            "h2",
+            "p",
+            ".button-group"
+          ]
+        },
+        {
+          "id": "content",
+          "name": "Plain section",
+          "selector": [
+            "#main-content > section.section:not(.inverse-section):not(.secondary-section):not(.accent-section)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards",
+            "columns",
+            "faq-list",
+            "ticker",
+            "team-profile",
+            "editorial-index",
+            "featured-article"
+          ],
+          "defaultContent": [
+            "h2",
+            "p",
+            "ul",
+            "ol",
+            "img"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "da"
+  }
+}

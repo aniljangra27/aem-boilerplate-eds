@@ -1,0 +1,24 @@
+/*
+ * WKND Adventures brand tokens.
+ * Measured from https://wknd-adventures.com/ (see migration-work/brand.json).
+ * Imported first by styles.css; everything else builds on these.
+ */
+
+:root {
+  /* colors */
+  --background-color: #fff;
+  --text-color: #0f1a14;
+  --text-color-muted: #7a8a80;
+  --text-color-subtle: #3d4f45;
+  --accent-color: #e8651a;
+  --light-color: #f0ece4;
+  --dark-color: #0f1a14;
+  --cream-color: #f5f0e8;
+  --forest-color: #1a3a2e;
+  --border-color: #c8c2b8;
+  --border-color-light: #ddd8cf;
+
+  /* fonts: Instrument Sans body, Syncopate headings (self-hosted in fonts.css) */
+  --body-font-family: 'Instrument Sans', instrument-sans-fallback, sans-serif;
+  --heading-font-family: syncopate, syncopate-fallback, sans-serif;
+}

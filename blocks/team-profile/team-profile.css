@@ -1,0 +1,92 @@
+/* stylelint-disable no-descending-specificity */
+
+/* Team Profile block — circular avatar + name/role + bio layout */
+
+.team-profile > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+/* avatar column: circle above name, sized to content */
+.team-profile .team-profile-avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-md);
+}
+
+.team-profile .team-profile-avatar p {
+  margin: 0;
+}
+
+.team-profile .team-profile-avatar p:has(picture, img) {
+  line-height: 0;
+}
+
+/* profile circle — 128px with 3px accent ring, image clipped inside */
+.team-profile .team-profile-avatar picture {
+  box-sizing: border-box;
+  display: block;
+  width: 128px;
+  height: 128px;
+  border: 3px solid var(--accent-color);
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.team-profile .team-profile-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* profile name — Syncopate heading font */
+.team-profile .team-profile-avatar p:not(:has(picture, img)) {
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-color);
+  margin: 0 0 var(--gap-md);
+}
+
+/* profile role */
+.team-profile em {
+  font-style: normal;
+  color: var(--text-color-muted);
+  font-size: var(--body-font-size-s);
+}
+
+/* bio paragraphs */
+.team-profile .team-profile-text p {
+  color: var(--text-color-muted);
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 var(--gap-md);
+}
+
+@media (width >= 768px) {
+  /* desktop: avatar left, text right */
+  .team-profile > div {
+    flex-direction: row;
+    gap: var(--gap-xl);
+    align-items: start;
+  }
+
+  /* Inset the profile row inside the tab pane */
+  .tabs-container .team-profile > div {
+    padding-left: var(--gap-md);
+  }
+
+  .team-profile .team-profile-avatar {
+    flex-shrink: 0;
+    width: 160px;
+  }
+
+  .team-profile .team-profile-text {
+    flex: 1;
+    max-width: var(--container-narrow-max-width);
+  }
+}

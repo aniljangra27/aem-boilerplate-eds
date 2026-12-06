@@ -1,20 +1,164 @@
+/* stylelint-disable no-descending-specificity */
+
+/* ----------------------------------------------------------------
+   Footer — dark inverse with accent top border (mobile first)
+   ---------------------------------------------------------------- */
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  background-color: var(--dark-color);
+  color: var(--background-color);
+  font-family: var(--body-font-family);
+  border-top: 4px solid var(--accent-color);
+  padding: var(--gap-3xl) 0;
 }
 
 footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+  margin: 0 auto;
+  max-width: var(--container-max-width);
+  box-sizing: border-box;
+  padding: 0 var(--gap-md);
 }
 
-footer .footer p {
+footer p {
+  margin: 0;
+  font-size: var(--body-font-size-s);
+  line-height: 1.6;
+  color: var(--footer-link-color);
+}
+
+/* Reset section styling inside footer (boilerplate fragment structure) */
+footer .section {
+  margin: 0;
+  padding: 0;
+}
+
+footer .section > div {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ----------------------------------------------------------------
+   Top section — brand + link columns (stacked on mobile)
+   ---------------------------------------------------------------- */
+footer .footer-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-xl);
+  margin-bottom: var(--gap-2xl);
+}
+
+/* Column headings */
+footer h4 {
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xs);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.7px;
+  color: var(--background-color);
+  margin: 0 0 var(--gap-md);
+}
+
+/* Column link lists */
+footer ul {
+  list-style: none;
+  padding: 0;
   margin: 0;
 }
 
-@media (width >= 900px) {
+footer li {
+  padding: 0;
+}
+
+footer a:any-link {
+  display: block;
+  padding: var(--gap-xs) 0;
+  font-size: var(--body-font-size-s);
+  line-height: 1.6;
+  color: var(--footer-link-color);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+footer a:hover {
+  color: var(--background-color);
+  text-decoration: none;
+}
+
+/* ----------------------------------------------------------------
+   Brand column — logo + two-line name (not a link) and tagline
+   ---------------------------------------------------------------- */
+footer .footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  margin-bottom: var(--gap-md);
+  color: var(--background-color);
+}
+
+footer .nav-logo-icon {
+  display: block;
+  width: var(--logo-icon-size);
+  height: var(--logo-icon-size);
+  flex-shrink: 0;
+}
+
+footer .nav-logo-icon img,
+footer .nav-logo-icon svg {
+  display: block;
+  width: var(--logo-icon-size);
+  height: var(--logo-icon-size);
+  color: var(--background-color);
+}
+
+/* logo asset is dark — render it white on the dark footer */
+footer .nav-logo-icon img {
+  filter: brightness(0) invert(1);
+}
+
+footer .nav-logo-text {
+  display: block;
+  font-family: var(--heading-font-family);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: var(--brand-letter-spacing);
+  line-height: 1.2;
+  color: var(--background-color);
+}
+
+/* ----------------------------------------------------------------
+   Bottom bar — copyright + slogan with divider
+   ---------------------------------------------------------------- */
+footer .footer-bottom .default-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--gap-md);
+  border-top: 1px solid var(--text-color-subtle);
+  padding-top: var(--gap-xl);
+}
+
+/* ----------------------------------------------------------------
+   Desktop — 4 equal columns (source reflows at 768px, like styles.css)
+   ---------------------------------------------------------------- */
+
+/* breakpoint-exception: source footer and project tokens (styles.css) reflow at 768px */
+@media (width >= 768px) {
   footer .footer > div {
-    padding: 40px 32px 24px;
+    padding: 0 var(--gap-lg);
+  }
+
+  /* --body-font-size-s scales to 16px on desktop; footer copy stays 14px */
+  footer p,
+  footer a:any-link {
+    font-size: var(--body-font-size-xs);
+  }
+
+  footer a:any-link {
+    padding: var(--gap-sm) 0;
+  }
+
+  footer .footer-top {
+    grid-template-columns: repeat(4, 1fr);
   }
 }

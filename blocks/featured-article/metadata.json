@@ -1,0 +1,22 @@
+{
+  "variantName": "featured-article",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + text + heading + link",
+    "purpose": "Featured story with image and content side by side"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells; image cell + content cell (tag-pill paragraph, heading, text, CTA link)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_e97fd346b31b-1"
+  ],
+  "usage": "Lead story highlight on landing pages.",
+  "reuseGuidance": "Use once per page for the main featured story."
+}
